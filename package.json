@@ -1,7 +1,7 @@
 {
-  "name": "my-qwik-library-name",
+  "name": "qwik-iconify",
   "version": "0.0.1",
-  "description": "Create a Qwik library",
+  "description": "A Qwik library for Iconify integration",
   "main": "./lib/index.qwik.mjs",
   "qwik": "./lib/index.qwik.mjs",
   "types": "./lib-types/index.d.ts",
@@ -34,7 +34,8 @@
     "release": "np",
     "start": "vite --open --mode ssr",
     "test": "echo \"No test specified\" && exit 0",
-    "qwik": "qwik"
+    "qwik": "qwik",
+    "prepack": "bun run build"
   },
   "devDependencies": {
     "@builder.io/qwik": "1.19.2",
@@ -50,5 +51,8 @@
     "undici": "*",
     "vite": "7.3.1",
     "vite-tsconfig-paths": "^4.2.1"
+  },
+  "peerDependencies": {
+    "@iconify/types": "^2.0.0"
   }
 }
