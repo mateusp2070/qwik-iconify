@@ -10,7 +10,7 @@ const excludeAll = (obj) => Object.keys(obj).map(makeRegex);
 export default defineConfig(() => {
   return {
     build: {
-      target: "es2020",
+      target: "es2021",
       lib: {
         entry: "./src/index.ts",
         formats: ["es", "cjs"],
